@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&family=Inter:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-bg-matte: #0D0D0D;
+  --color-neon-purple: #7209B7;
+  --color-neon-pink: #FF00C8;
+  --color-neon-green: #A7FF0A;
+  --color-neon-hover: #FF4DDA;
+  --color-text-bright: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply font-sans text-white bg-bg-matte selection:bg-neon-purple/50;
+  }
+  h1, h2, h3, h4 {
+    @apply font-display text-white;
+  }
+}
+
+.neon-gradient {
+  background: linear-gradient(135deg, var(--color-neon-purple) 0%, var(--color-neon-pink) 100%);
+}
+
+.purple-gradient {
+  background: linear-gradient(135deg, #4A0E5C 0%, var(--color-neon-purple) 100%);
+}
+
+.neon-gradient-text {
+  background: linear-gradient(to right, var(--color-neon-purple), var(--color-neon-pink));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-text {
+  background: linear-gradient(to right, #FFD700, #FDB931, #A7FF0A);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.neon-border {
+  border: 1px solid rgba(114, 9, 183, 0.3);
+}
+
+.neon-glow-pink {
+  box-shadow: 0 0 20px rgba(255, 0, 200, 0.4);
+}
+
+.neon-glow-purple {
+  box-shadow: 0 0 20px rgba(114, 9, 183, 0.4);
+}
+
+.neon-glow-green {
+  box-shadow: 0 0 20px rgba(167, 255, 10, 0.4);
+}
+
+.glass-card {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.03);
+}
